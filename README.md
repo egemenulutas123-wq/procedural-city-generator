@@ -85,4 +85,4 @@ CityGenerator          ← Ana orkestratör
 
 ## Lisans
 
-MIT — Egemen Ulutaş / [@coderift](https://github.com/coderift)
+MIT — Egemen Ulutaş / 
